@@ -1,0 +1,72 @@
+import requests
+
+response = requests.get('https://www.logandbPSG.com')
+print(response.text)
+
+
+
+/* Apply font and background */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #BABABA;
+    padding-bottom: 60px; /* Prevent footer from covering content */
+}
+
+/* Header with logo and nav */
+.header {
+    display: flex;
+    justify-content: space-between; /* Keep nav and logo on edges */
+    align-items: center;
+    background-color: #42B7FF;
+    padding: 10px 20px;
+}
+
+/* Force nav to appear left and logo right */
+.nav {
+    order: 1;  /* nav first */
+}
+
+.logo {
+    order: 2;  /* logo second */
+}
+
+/* Logo styling */
+.logo img {
+    height: 100px;
+    width: auto; /* maintain aspect ratio */
+}
+
+/* Navigation bar links */
+.nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+.nav a:hover {
+    background-color: #2a93cc; /* Slightly darker blue on hover */
+}
+
+/* Content area */
+.content {
+    padding: 20px;
+    background-color: white;
+    margin: 20px auto;
+    border-radius: 6px;
+    max-width: px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* Footer */
+.footer {
+    background-color: #42B7FF;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
